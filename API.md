@@ -683,7 +683,7 @@ Command:
     {
         "id": 22,
         "type": "remove_profile",
-        "id": 28491
+        "profile_id": 28491
     }
 
 `id` is the unique id of the profile
