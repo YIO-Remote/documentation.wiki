@@ -976,7 +976,7 @@ Command:
     {
         "id": 22,
         "type": "remove_group",
-        "id": "ac9aa887-8d66-440d-b6fa-74ac2cbe9aed"
+        "group_id": "ac9aa887-8d66-440d-b6fa-74ac2cbe9aed"
     }
 
 `id` is the unique id of the group
