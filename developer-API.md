@@ -149,7 +149,9 @@ Inform the dock that the remote battery is charged.
 
 # YIO Remote API
 
-There's a websocket based API for communicating with the remote, running on port 946(YIO). Mainly used by the web configurator tool and the YIO Dock.  
+There's a [WebSocket](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) based API for communicating with the remote, running on port 946(YIO). Mainly used by the web configurator tool and the YIO Dock.  
+See [YIO WebSocket API](API) for more information.
+
 The API automatically starts on power up and is always running in the background. The API is stopped, before wifi is turned off and started, after wifi is turned on.  
 Messages are sent in JSON format.
 
