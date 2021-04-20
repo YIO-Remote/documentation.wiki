@@ -56,8 +56,7 @@ Supported IR Extenders
 
 **API**  
 [API](developer-API)  
-[Dock API](developer-API#yio-remote-api)  
-[Remote API](developer-API#yio-remote-api)  
+[WebSocket API](API)  
 
 **Generic**  
 [SSH/SCP](Access-ssh-scp)  
